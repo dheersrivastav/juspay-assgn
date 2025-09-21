@@ -1,6 +1,4 @@
 import React from 'react';
-import { motion } from 'framer-motion';
-import { ArrowRight, Code, Palette, Smartphone, Zap } from 'lucide-react';
 
 const LandingPage: React.FC = () => {
   return (

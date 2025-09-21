@@ -16,7 +16,6 @@ import {
   ChevronRight,
   ChevronDown
 } from 'lucide-react';
-import { useTheme } from '../context/ThemeContext';
 import { cn } from '../utils/cn';
 
 interface SidebarItem {
@@ -76,7 +75,6 @@ interface SidebarProps {
 }
 
 const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose, onNavigate, currentView }) => {
-  const { theme } = useTheme();
   const [expandedItems, setExpandedItems] = useState<string[]>(['dashboards', 'pages']);
 
   const toggleExpanded = (itemId: string) => {
